@@ -7,7 +7,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=700&size=24&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=800&height=50&lines=I+turn+ideas+into+useful+software+%F0%9F%9A%80;Cloud+%E2%80%A2+DevOps+%E2%80%A2+Applied+AI;Build.+Automate.+Break.+Learn.+Repeat.;Always+building+something+worth+sharing" alt="I build useful software across cloud, DevOps, and applied AI">
   </a>
 
-  <h3>Hey there! <img src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/Hi.gif" width="32" alt="Waving hand"> I build, automate, and share what I learn.</h3>
+  <h3>Cloud, DevOps, and applied AI—built into useful tools.</h3>
 
   <p>
     <a href="https://github.com/Sabyasachi-Seal?tab=followers"><img src="https://img.shields.io/github/followers/Sabyasachi-Seal?style=for-the-badge&logo=github&label=FOLLOW%20MY%20JOURNEY&labelColor=161b22&color=1f6feb" alt="Follow Sabyasachi Seal on GitHub"></a>
@@ -24,7 +24,7 @@
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/Hi.gif" width="30" alt="Hello"> A little about me
+## What I build
 
 <img align="right" width="34%" src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/coder2.gif" alt="Developer working at dual monitors">
 
@@ -41,69 +41,82 @@ open_to: Collaboration and exciting ideas
 
 - 🚀 **What drives me:** learning by building and making complex things simpler.
 - 🤝 **Let’s collaborate on:** cloud, AI/ML, DevOps, and developer tools.
-- ✍️ **Find me beyond GitHub:** [Medium](https://medium.com/@yoboy907) · [YouTube](https://www.youtube.com/channel/UC5VBAKQWkYdrALsQ_W8woCg) · [Portfolio](https://sabyasachiseal.com).
+- ✍️ **Find me beyond GitHub:** [Medium](https://medium.com/@yoboy907) · [YouTube](https://www.youtube.com/channel/UC5VBAKQWkYdrALsQ_W8woCg).
 - ⚡ **My motto:** *Build. Automate. Break. Learn. Repeat.*
 
-<br clear="right">
+---
+
+## 🚀 Selected work
+
+Practical tools for developers, communities, and teams. Each project has a purpose beyond the technology stack.
+
+### Automation & developer tools
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA">Certificate Generator MLSA</a></h4>
+      <p>Turns event participant lists into personalized certificates and emails them automatically.</p>
+      <p><code>Python</code> <code>HTML/CSS</code> <code>Automation</code></p>
+      <p><a href="https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA"><strong>Repository</strong></a> · <a href="https://certificate-generator-mlsa-v2.vercel.app"><strong>V2 demo</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Sabyasachi-Seal/GitCode">GitCode</a></h4>
+      <p>Exports LeetCode and CodeChef solutions into organized folders and commits them to Git.</p>
+      <p><code>Python</code> <code>Selenium</code> <code>Git</code></p>
+      <p><a href="https://github.com/Sabyasachi-Seal/GitCode"><strong>Repository</strong></a> · <a href="https://www.youtube.com/watch?v=VFs-nRr9Gxk"><strong>Walkthrough</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Sabyasachi-Seal/Repository_Views">Repository Views</a></h4>
+      <p>Collects repository traffic and turns it into automated reports and graphs.</p>
+      <p><code>Python</code> <code>GitHub Actions</code> <code>GitHub API</code></p>
+      <p><a href="https://github.com/Sabyasachi-Seal/Repository_Views"><strong>Explore the repository →</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Sabyasachi-Seal/AmazonPriceDropAlert">Amazon Price Drop Alert</a></h4>
+      <p>Tracks product prices and sends an email alert when a price falls.</p>
+      <p><code>Python</code> <code>BeautifulSoup</code> <code>SMTP</code></p>
+      <p><a href="https://github.com/Sabyasachi-Seal/AmazonPriceDropAlert"><strong>Explore the repository →</strong></a></p>
+    </td>
+  </tr>
+</table>
+
+### AI & applied intelligence
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Sabyasachi-Seal/ResumeShortlistAI">ResumeShortlistAI</a></h4>
+      <p>Shortlists resumes against job descriptions using a multi-agent workflow and notifies candidates.</p>
+      <p><code>Python</code> <code>Multi-agent AI</code> <code>Automation</code></p>
+      <p><a href="https://github.com/Sabyasachi-Seal/ResumeShortlistAI"><strong>Repository</strong></a> · <a href="https://youtu.be/-VPYyvuyF24"><strong>Demo</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Sabyasachi-Seal/InfluenceLens">InfluenceLens</a></h4>
+      <p>Reviews influencer content against campaign briefs and returns structured, brand-aware feedback.</p>
+      <p><code>FastAPI</code> <code>Gemini</code> <code>LlamaIndex</code></p>
+      <p><a href="https://github.com/Sabyasachi-Seal/InfluenceLens"><strong>Explore the repository →</strong></a></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://github.com/Sabyasachi-Seal?tab=repositories&q=&type=&language=&sort=stargazers"><strong>Explore all 81 public repositories →</strong></a></p>
 
 ---
 
-## 📊 My GitHub at a glance
-
-<div align="center">
-  <img width="49%" height="195" src="https://github-readme-stats.vercel.app/api?username=Sabyasachi-Seal&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="Sabyasachi's GitHub statistics">
-  <img width="49%" height="195" src="https://streak-stats.demolab.com/?user=Sabyasachi-Seal&theme=tokyonight&hide_border=true" alt="Sabyasachi's GitHub contribution streak">
-  <br><br>
-  <img width="42%" height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sabyasachi-Seal&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Sabyasachi's most-used programming languages">
-</div>
-
----
-
-## 🚀 Things I’ve built
-
-### 🏆 Certificate Generator MLSA
-
-<a href="https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA">
-  <img align="right" width="43%" src="https://github.com/user-attachments/assets/e53cf703-a1c4-4968-a238-2b34d494a89c" alt="Certificate Generator MLSA web application">
-</a>
-
-**Turn a participant list into personalized certificates—then email them automatically.**
-
-A practical event-automation tool that grew into my most-starred project, built for Microsoft Learn Student Ambassador events.
-
-`Python` `HTML/CSS` `Automation`
-
-**[Explore the project →](https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA)**
-
-<br clear="right">
-
-### More projects worth exploring
-
-<div align="center">
-  <a href="https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sabyasachi-Seal&repo=Certificate-Generator-MLSA&theme=tokyonight&hide_border=true&description_lines_count=2" alt="Certificate Generator MLSA repository"></a>
-  <a href="https://github.com/Sabyasachi-Seal/GitCode"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sabyasachi-Seal&repo=GitCode&theme=tokyonight&hide_border=true&description_lines_count=2" alt="GitCode repository"></a>
-  <br><br>
-  <a href="https://github.com/Sabyasachi-Seal/ResumeShortlistAI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sabyasachi-Seal&repo=ResumeShortlistAI&theme=tokyonight&hide_border=true&description_lines_count=2" alt="ResumeShortlistAI repository"></a>
-  <a href="https://github.com/Sabyasachi-Seal/InfluenceLens"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sabyasachi-Seal&repo=InfluenceLens&theme=tokyonight&hide_border=true&description_lines_count=2" alt="InfluenceLens repository"></a>
-</div>
-
-| Automation & utilities | What it does |
-| --- | --- |
-| **[Repository Views](https://github.com/Sabyasachi-Seal/Repository_Views)** | Automated repository traffic reports and graphs using GitHub Actions and the GitHub API. |
-| **[Amazon Price Drop Alert](https://github.com/Sabyasachi-Seal/AmazonPriceDropAlert)** | Tracks product prices and sends an email alert when a price falls. |
-| **[InfluenceLens](https://github.com/Sabyasachi-Seal/InfluenceLens)** | Reviews influencer content against brand briefs using Gemini, LlamaIndex, and FastAPI. |
-
-<p align="center"><a href="https://github.com/Sabyasachi-Seal?tab=repositories"><strong>There’s plenty more—explore all my repositories →</strong></a></p>
-
----
-
-## 🧰 My favorite tools
+## 🧰 How I build
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=aws,azure,gcp,python,ts,js,java,react,nextjs,nodejs,fastapi,flask,docker,linux,githubactions,git&perline=8" alt="AWS, Azure, Google Cloud, Python, TypeScript, JavaScript, Java, React, Next.js, Node.js, FastAPI, Flask, Docker, Linux, GitHub Actions, and Git">
-  <br><br>
-  <strong>Cloud architecture · CI/CD · Developer automation · LLM workflows · Full-stack applications</strong>
 </div>
+
+| Focus | Tools I use |
+| --- | --- |
+| **Cloud & DevOps** | AWS, Azure, Google Cloud, Docker, Linux, GitHub Actions, CI/CD |
+| **Applications** | Python, TypeScript, FastAPI, Flask, React, Next.js, Node.js |
+| **Applied AI** | LLM workflows, multi-agent systems, Gemini, LangChain, LlamaIndex |
 
 ---
 
@@ -128,9 +141,18 @@ A practical event-automation tool that grew into my most-starred project, built 
 
 ---
 
-## 🐍 Watch my contributions come alive
+## 📊 Activity and contribution art
 
 <div align="center">
+  <details>
+    <summary><strong>View my GitHub statistics and language breakdown</strong></summary>
+    <br>
+    <img width="49%" height="195" src="https://github-readme-stats.vercel.app/api?username=Sabyasachi-Seal&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="Sabyasachi's GitHub statistics">
+    <img width="49%" height="195" src="https://streak-stats.demolab.com/?user=Sabyasachi-Seal&theme=tokyonight&hide_border=true" alt="Sabyasachi's GitHub contribution streak">
+    <br><br>
+    <img width="42%" height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sabyasachi-Seal&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Sabyasachi's most-used programming languages">
+  </details>
+  <br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/github-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/github-snake.svg">
@@ -153,9 +175,13 @@ A practical event-automation tool that grew into my most-starred project, built 
   <p>Follow for cloud experiments, automation projects, AI builds, and practical engineering notes.</p>
   <a href="https://github.com/Sabyasachi-Seal?tab=followers"><img src="https://img.shields.io/github/followers/Sabyasachi-Seal?style=for-the-badge&logo=github&label=FOLLOW%20%40SABYASACHI-SEAL&labelColor=161b22&color=8b5cf6" alt="Follow Sabyasachi Seal on GitHub"></a>
   <br><br>
-  <a href="https://github.com/Sabyasachi-Seal?tab=followers">
-    <img src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/main/followers.svg" alt="The amazing community following Sabyasachi on GitHub" width="100%">
-  </a>
+  <details>
+    <summary><strong>Meet some of the community</strong></summary>
+    <br>
+    <a href="https://github.com/Sabyasachi-Seal?tab=followers">
+      <img src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/main/followers.svg" alt="The amazing community following Sabyasachi on GitHub" width="100%">
+    </a>
+  </details>
   <p><strong>Star a project you find useful, open an issue with an idea, or just say hello.</strong></p>
 </div>
 
