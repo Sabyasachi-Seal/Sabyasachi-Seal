@@ -111,11 +111,10 @@ A practical event-automation tool that grew into my most-starred project, built 
 
 **Cloud, DevOps, AI, and lessons learned while building.** Follow along on [Medium](https://medium.com/@yoboy907) for the full story.
 
-<!-- BLOG-POST-LIST:START -->
-- [Bedrock AgentCore: Production Agents, Zero Sweat💫](https://medium.com/@yoboy907/bedrock-agentcore-production-agents-zero-sweat-463857edcb4c?source=rss-440d4323ee2------2)
-- [Dodging Downtime with AWS DevOps Agent🚀](https://medium.com/@yoboy907/dodging-downtime-with-aws-devops-agent-b1a8a96ec9f5?source=rss-440d4323ee2------2)
-- [Developing Self-Healing and Auto-Maintaining EC2 Instances Like a Chill Guy💯](https://medium.com/@yoboy907/developing-self-healing-and-auto-maintaining-ec2-instances-like-a-chill-guy-65d8959576b2?source=rss-440d4323ee2------2)
-- [How to Brick a Billion Devices: A Microsoft-CrowdStrike Symphony🚀](https://medium.com/@yoboy907/how-to-brick-a-billion-devices-a-microsoft-crowdstrike-symphony-73dae61779bb?source=rss-440d4323ee2------2)
+<!-- BLOG-POST-LIST:START -->- [Bedrock AgentCore: Production Agents, Zero Sweat](https://medium.com/@yoboy907/bedrock-agentcore-production-agents-zero-sweat-463857edcb4c?source=rss-440d4323ee2------2)
+- [Dodging Downtime with AWS DevOps Agent](https://medium.com/@yoboy907/dodging-downtime-with-aws-devops-agent-b1a8a96ec9f5?source=rss-440d4323ee2------2)
+- [Developing Self-Healing and Auto-Maintaining EC2 Instances Like a Chill Guy](https://medium.com/@yoboy907/developing-self-healing-and-auto-maintaining-ec2-instances-like-a-chill-guy-65d8959576b2?source=rss-440d4323ee2------2)
+- [How to Brick a Billion Devices: A Microsoft-CrowdStrike Symphony](https://medium.com/@yoboy907/how-to-brick-a-billion-devices-a-microsoft-crowdstrike-symphony-73dae61779bb?source=rss-440d4323ee2------2)
 <!-- BLOG-POST-LIST:END -->
 
 ### 🎥 Prefer watching instead?
