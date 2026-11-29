@@ -1,10 +1,15 @@
-name: Update follower showcase
+name: Daily follower and profile activity
 
 on:
   schedule:
     # 06:00 IST, once per day.
     - cron: "30 0 * * *"
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview the daily plan without committing or pushing
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -16,7 +21,12 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
+    env:
+      GIT_AUTHOR_NAME: Sabyasachi-Seal
+      GIT_AUTHOR_EMAIL: 36451386+Sabyasachi-Seal@users.noreply.github.com
+      GIT_COMMITTER_NAME: github-actions[bot]
+      GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
     steps:
       - name: Check out profile
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -31,13 +41,45 @@ jobs:
       - name: Install image dependency
         run: python -m pip install --disable-pip-version-check Pillow==12.0.0
 
-      - name: Generate follower showcase
+      - name: Test deterministic daily plans
+        run: python -m unittest discover -s tests -v
+
+      - name: Generate daily updates without publishing
+        if: github.event_name == 'workflow_dispatch' && inputs.dry_run
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/followers.py
+        run: |
+          preview="$(mktemp -d)"
+          python scripts/daily_activity.py --dry-run --root "$preview"
+          echo "Dry-run artifacts are in $preview"
 
-      - name: Commit only a changed follower card
+      - name: Generate and commit daily updates
+        if: github.event_name == 'schedule' || !inputs.dry_run
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/daily_activity.py
+
+      - name: Push only the new daily commits
+        if: github.event_name == 'schedule' || !inputs.dry_run
         shell: bash
         run: |
-          bash scripts/commit-and-push.sh \
-            "chore: update follower showcase" followers.svg
+          if git diff --quiet origin/main..HEAD; then
+            echo "No new daily activity commits."
+            exit 0
+          fi
+          git config pull.rebase true
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin main; then
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+            else
+              git rebase --abort || true
+              git stash pop || true
+              echo "Unable to rebase daily updates safely." >&2
+              exit 1
+            fi
+            echo "Remote changed; retrying ($attempt/3)."
+          done
+          echo "Unable to publish daily updates safely." >&2
+          exit 1

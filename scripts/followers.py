@@ -5,11 +5,14 @@ from __future__ import annotations
 
 import argparse
 import base64
+from datetime import datetime, timezone
+import hashlib
 import html
 import io
 import json
 import os
 from pathlib import Path
+import random
 import time
 import urllib.error
 import urllib.request
@@ -74,7 +77,7 @@ def avatar(follower: dict[str, object], token: str) -> str:
     )
 
 
-def render(user: str, followers: list[dict[str, object]], total: int) -> str:
+def render(user: str, followers: list[dict[str, object]], total: int, day: str) -> str:
     columns = 12
     cell = 66
     left = 42
@@ -83,13 +86,16 @@ def render(user: str, followers: list[dict[str, object]], total: int) -> str:
     width = left * 2 + columns * cell
     height = top + rows * cell + 64
 
+    positioned_followers = []
     for index, follower in enumerate(followers):
-        follower["x"] = left + (index % columns) * cell
-        follower["y"] = top + (index // columns) * cell
+        positioned = dict(follower)
+        positioned["x"] = left + (index % columns) * cell
+        positioned["y"] = top + (index // columns) * cell
+        positioned_followers.append(positioned)
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title description">
   <title id="title">{total:,} people following Sabyasachi Seal</title>
-  <desc id="description">A showcase of the {len(followers)} most recent followers. Select an avatar to visit their GitHub profile.</desc>
+  <desc id="description">A showcase of the {len(followers)} newest followers, updated {day}. Select an avatar to visit their GitHub profile.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d1117"/>
@@ -102,8 +108,8 @@ def render(user: str, followers: list[dict[str, object]], total: int) -> str:
   <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="15" fill="none" stroke="#58a6ff" stroke-opacity="0.22"/>
   <text x="{left}" y="47" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="24" font-weight="700">Thanks for being part of the journey</text>
   <text x="{left}" y="77" fill="#a5d6ff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">{total:,} followers and growing · Newest community members</text>
-  {''.join(avatar(follower, os.environ.get('GITHUB_TOKEN', '')) for follower in followers)}
-  <text x="{left}" y="{height - 25}" fill="#d2a8ff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">Follow @Sabyasachi-Seal for cloud, DevOps, AI, and automation projects.</text>
+  {''.join(avatar(follower, os.environ.get('GITHUB_TOKEN', '')) for follower in positioned_followers)}
+  <text x="{left}" y="{height - 25}" fill="#d2a8ff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">Updated {day} (UTC) · Follow @Sabyasachi-Seal for cloud, DevOps, AI, and automation projects.</text>
 </svg>
 """
 
@@ -113,9 +119,13 @@ def main() -> None:
     parser.add_argument("--user", default="Sabyasachi-Seal")
     parser.add_argument("--limit", type=int, default=48)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument("--date", help="UTC refresh date in YYYY-MM-DD format; defaults to today")
+    parser.add_argument("--shuffle", action="store_true", help="Deterministically rotate the follower showcase each day")
     args = parser.parse_args()
     if not 1 <= args.limit <= 100:
         parser.error("--limit must be between 1 and 100")
+    day = args.date or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    datetime.strptime(day, "%Y-%m-%d")
 
     token = os.environ.get("GITHUB_TOKEN", "")
     user_data, _ = request(f"{API_ROOT}/users/{args.user}", token, "application/vnd.github+json")
@@ -128,9 +138,11 @@ def main() -> None:
     followers = json.loads(data)
     if not followers:
         raise ValueError("No followers returned; keeping the existing card")
+    if args.shuffle:
+        random.Random(f"{args.user}:{day}:follower-showcase").shuffle(followers)
 
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(render(args.user, followers, total), encoding="utf-8")
+    args.output.write_text(render(args.user, followers, total, day), encoding="utf-8")
     print(f"Rendered {len(followers)} of {total:,} followers to {args.output}")
 
 
