@@ -13,11 +13,19 @@
       ],
       "message": "chore: automated project-spotlight refresh [2/4]",
       "task": "project-spotlight"
+    },
+    {
+      "files": [
+        "automation/repository-digest.md"
+      ],
+      "message": "chore: automated repository-digest refresh [3/4]",
+      "task": "repository-digest"
     }
   ],
   "completedTasks": [
     "followers",
-    "project-spotlight"
+    "project-spotlight",
+    "repository-digest"
   ],
   "date": "2026-11-29",
   "plannedTasks": [
