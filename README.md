@@ -7,7 +7,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=700&size=24&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=800&height=50&lines=I+turn+ideas+into+useful+software+%F0%9F%9A%80;Cloud+%E2%80%A2+DevOps+%E2%80%A2+Applied+AI;Build.+Automate.+Break.+Learn.+Repeat.;Always+building+something+worth+sharing" alt="I build useful software across cloud, DevOps, and applied AI">
   </a>
 
-  <h3>Cloud, DevOps, and applied AI—built into useful tools.</h3>
+  <h3>GenAI systems, cloud automation, and developer experiences.</h3>
 
   <p>
     <a href="https://github.com/Sabyasachi-Seal?tab=followers"><img src="https://img.shields.io/github/followers/Sabyasachi-Seal?style=for-the-badge&logo=github&label=FOLLOW%20MY%20JOURNEY&labelColor=161b22&color=1f6feb" alt="Follow Sabyasachi Seal on GitHub"></a>
@@ -31,16 +31,16 @@
 ```yaml
 name: Sabyasachi Seal
 location: India
-focus: [Cloud, DevOps, Applied AI]
+focus: [GenAI, Cloud, Developer Experience]
 currently_learning: Production AI systems
 loves_building: Developer tools and automation
 open_to: Collaboration and exciting ideas
 ```
 
-**I turn cloud infrastructure, LLM workflows, and repetitive tasks into useful systems.** I enjoy experimenting with new technology, building tools that solve real problems, and sharing the journey through code, blogs, and videos.
+**I build GenAI applications, cloud automations, and developer experiences that make complex technology useful.** I’m a GenAI & ML engineer at Tata Consultancy Services, and I enjoy sharing the journey through code, blogs, and videos.
 
 - 🚀 **What drives me:** learning by building and making complex things simpler.
-- 🤝 **Let’s collaborate on:** cloud, AI/ML, DevOps, and developer tools.
+- 🤝 **Let’s collaborate on:** GenAI systems, cloud automation, and developer tools.
 - ✍️ **Find me beyond GitHub:** [Medium](https://medium.com/@yoboy907) · [YouTube](https://www.youtube.com/channel/UC5VBAKQWkYdrALsQ_W8woCg).
 - ⚡ **My motto:** *Build. Automate. Break. Learn. Repeat.*
 
@@ -48,56 +48,56 @@ open_to: Collaboration and exciting ideas
 
 ## 🚀 Selected work
 
-Practical tools for developers, communities, and teams. Each project has a purpose beyond the technology stack.
+AI systems, cloud automations, and developer experiences. These projects represent the problems I enjoy solving now—not just my most-starred repositories.
 
-### Automation & developer tools
+### AI agents & intelligent applications
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA">Certificate Generator MLSA</a></h4>
-      <p>Turns event participant lists into personalized certificates and emails them automatically.</p>
-      <p><code>Python</code> <code>HTML/CSS</code> <code>Automation</code></p>
-      <p><a href="https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA"><strong>Repository</strong></a> · <a href="https://certificate-generator-mlsa-v2.vercel.app"><strong>V2 demo</strong></a></p>
+      <h4><a href="https://github.com/Sabyasachi-Seal/LangLawyer">LangLawyer</a></h4>
+      <p>A legal research assistant orchestrating a supervisor, researcher, analyzer, and drafter through a stateful LangGraph workflow.</p>
+      <p><code>LangGraph</code> <code>LangChain</code> <code>Multi-agent AI</code></p>
+      <p><a href="https://github.com/Sabyasachi-Seal/LangLawyer"><strong>Explore the architecture →</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Sabyasachi-Seal/GitCode">GitCode</a></h4>
-      <p>Exports LeetCode and CodeChef solutions into organized folders and commits them to Git.</p>
-      <p><code>Python</code> <code>Selenium</code> <code>Git</code></p>
-      <p><a href="https://github.com/Sabyasachi-Seal/GitCode"><strong>Repository</strong></a> · <a href="https://www.youtube.com/watch?v=VFs-nRr9Gxk"><strong>Walkthrough</strong></a></p>
+      <h4><a href="https://github.com/Sabyasachi-Seal/EmailChat">EmailChat</a></h4>
+      <p>Chat with your emails through WhatsApp using an AI agent, Bedrock models, pgVector retrieval, and persistent chat memory.</p>
+      <p><code>AWS Bedrock</code> <code>n8n</code> <code>pgVector</code></p>
+      <p><a href="https://github.com/Sabyasachi-Seal/EmailChat"><strong>Explore the workflow →</strong></a></p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/Sabyasachi-Seal/Repository_Views">Repository Views</a></h4>
-      <p>Collects repository traffic and turns it into automated reports and graphs.</p>
-      <p><code>Python</code> <code>GitHub Actions</code> <code>GitHub API</code></p>
-      <p><a href="https://github.com/Sabyasachi-Seal/Repository_Views"><strong>Explore the repository →</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/Sabyasachi-Seal/AmazonPriceDropAlert">Amazon Price Drop Alert</a></h4>
-      <p>Tracks product prices and sends an email alert when a price falls.</p>
-      <p><code>Python</code> <code>BeautifulSoup</code> <code>SMTP</code></p>
-      <p><a href="https://github.com/Sabyasachi-Seal/AmazonPriceDropAlert"><strong>Explore the repository →</strong></a></p>
-    </td>
-  </tr>
-</table>
-
-### AI & applied intelligence
-
-<table>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Sabyasachi-Seal/ResumeShortlistAI">ResumeShortlistAI</a></h4>
-      <p>Shortlists resumes against job descriptions using a multi-agent workflow and notifies candidates.</p>
-      <p><code>Python</code> <code>Multi-agent AI</code> <code>Automation</code></p>
+      <p>Analyze resumes against job requirements, shortlist matches above a threshold, and generate candidate notifications with Ollama.</p>
+      <p><code>Ollama</code> <code>LangChain</code> <code>Gradio</code></p>
       <p><a href="https://github.com/Sabyasachi-Seal/ResumeShortlistAI"><strong>Repository</strong></a> · <a href="https://youtu.be/-VPYyvuyF24"><strong>Demo</strong></a></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Sabyasachi-Seal/InfluenceLens">InfluenceLens</a></h4>
-      <p>Reviews influencer content against campaign briefs and returns structured, brand-aware feedback.</p>
-      <p><code>FastAPI</code> <code>Gemini</code> <code>LlamaIndex</code></p>
-      <p><a href="https://github.com/Sabyasachi-Seal/InfluenceLens"><strong>Explore the repository →</strong></a></p>
+      <p>A FastAPI service that retrieves campaign briefs and uses Gemini to review influencer content for alignment and brand safety.</p>
+      <p><code>Gemini</code> <code>LlamaIndex</code> <code>FastAPI</code></p>
+      <p><a href="https://github.com/Sabyasachi-Seal/InfluenceLens"><strong>Explore the API →</strong></a></p>
+    </td>
+  </tr>
+</table>
+
+### Cloud automation & developer experience
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Sabyasachi-Seal/google-portfolio">AI-Powered Portfolio</a></h4>
+      <p>A search-inspired portfolio that lets visitors explore projects, skills, writing, and experience through AI-assisted answers.</p>
+      <p><code>TypeScript</code> <code>Next.js</code> <code>Google Gemini</code></p>
+      <p><a href="https://github.com/Sabyasachi-Seal/google-portfolio"><strong>Repository</strong></a> · <a href="https://sabyasachiseal.com"><strong>Live experience</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA-V2">Certificate Generator V2</a></h4>
+      <p>A serverless event tool for validating recipients, generating personalized PDF certificates, and delivering them by email.</p>
+      <p><code>Python</code> <code>Vercel Functions</code> <code>WeasyPrint</code></p>
+      <p><a href="https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA-V2"><strong>Repository</strong></a> · <a href="https://certificate-generator-mlsa-v2.vercel.app"><strong>Live demo</strong></a></p>
     </td>
   </tr>
 </table>
