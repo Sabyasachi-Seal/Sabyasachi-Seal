@@ -1,42 +1,46 @@
-name: Update contribution graph
+name: Update 3D contribution graph
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    # 05:45 IST, once per day.
+    - cron: "15 0 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: contribution-graph
+  group: profile-main-updates
   cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Check out profile
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
 
-      - name: Generate contribution graph
-        uses: Sabyasachi-Seal/3DContributionGraph@CustomFolderV3
+      - name: Generate graph with maintained upstream action
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          MAX_REPOS: 100
+          SETTING_JSON: .github/3d-contrib-settings.json
 
-      - name: Commit graph changes
+      - name: Keep the existing README image path
+        shell: bash
         run: |
-          if [ -z "$(git status --porcelain -- 3DGraphs)" ]; then
-            echo "No contribution graph changes."
-            exit 0
-          fi
+          mkdir -p 3DGraphs
+          cp profile-3d-contrib/profile-night-rainbow.svg \
+            3DGraphs/profile-night-rainbow.svg
 
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add 3DGraphs
-          git diff --cached --quiet && exit 0
-          git commit -m "chore: update contribution graph"
-          git push
+      - name: Commit only changed graph files
+        shell: bash
+        run: |
+          bash scripts/commit-and-push.sh \
+            "chore: update 3D contribution graph" \
+            profile-3d-contrib 3DGraphs

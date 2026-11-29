@@ -1,7 +1,8 @@
-name: Update profile content
+name: Update blog and contribution snake
 
 on:
   schedule:
+    # 05:45 IST, once per day.
     - cron: "15 0 * * *"
   workflow_dispatch:
 
@@ -9,20 +10,21 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-content
+  group: profile-main-updates
   cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Check out profile
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
 
       - name: Update latest Medium posts
-        uses: gautamkrishnar/blog-post-workflow@v1.9.8
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
         with:
           feed_list: "https://medium.com/feed/@yoboy907"
           max_post_count: "4"
@@ -32,33 +34,47 @@ jobs:
           retry_count: "3"
           retry_wait_time: "30"
 
-      - name: Update contribution snake
-        uses: Platane/snk/svg-only@v3.5.0
+      - name: Commit new blog posts
+        shell: bash
+        run: |
+          bash scripts/commit-and-push.sh \
+            "docs: update latest blog posts" README.md
+
+      - name: Update light and dark contribution snakes
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
           github_user_name: Sabyasachi-Seal
           outputs: |
             img/github-snake.svg?palette=github&color_snake=%231f6feb
             img/github-snake-dark.svg?palette=github-dark&color_snake=%2358a6ff
 
-      - name: Commit content changes
-        run: |
-          if git diff --quiet -- README.md; then
-            echo "No new blog posts."
-          else
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md
-            git commit -m "docs: update latest blog posts"
-            git push
-          fi
-
-      - name: Publish contribution snake
-        uses: crazy-max/ghaction-github-pages@v5
-        with:
-          target_branch: ouput
-          build_dir: img
-          keep_history: true
-          allow_empty_commit: false
-          commit_message: "chore: update contribution snake"
+      - name: Commit only changed snake assets
+        shell: bash
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TARGET_BRANCH: ouput
+        run: |
+          worktree="$(mktemp -d)"
+          git worktree add "$worktree" "origin/$TARGET_BRANCH"
+          cp img/github-snake.svg img/github-snake-dark.svg "$worktree/"
+          git -C "$worktree" config user.name "github-actions[bot]"
+          git -C "$worktree" config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$worktree" add github-snake.svg github-snake-dark.svg
+          if git -C "$worktree" diff --cached --quiet; then
+            echo "No contribution snake changes."
+            exit 0
+          fi
+          git -C "$worktree" commit -m "chore: update contribution snake"
+          for attempt in 1 2 3; do
+            if git -C "$worktree" pull --rebase origin "$TARGET_BRANCH"; then
+              if git -C "$worktree" push origin "HEAD:$TARGET_BRANCH"; then
+                exit 0
+              fi
+            else
+              git -C "$worktree" rebase --abort || true
+              echo "Unable to rebase the snake branch safely." >&2
+              exit 1
+            fi
+            echo "Snake branch changed; retrying ($attempt/3)."
+          done
+          exit 1

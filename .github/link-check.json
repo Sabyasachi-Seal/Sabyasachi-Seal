@@ -1,0 +1,14 @@
+{
+  "ignorePatterns": [
+    {
+      "pattern": "^https://medium.com/"
+    },
+    {
+      "pattern": "^mailto:"
+    }
+  ],
+  "timeout": "20s",
+  "retryCount": 2,
+  "retryDelay": "5s",
+  "aliveStatusCodes": [200, 206, 403, 429, 999]
+}
