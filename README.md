@@ -1,326 +1,173 @@
-<!--Made By Sabyasachi-->
-<div align="center" >
-   <a href="https://sabyasachiseal.com">
-   <img width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/action2.gif" href="https://sabyasachiseal.com" /></a>
-</div>
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img height=50 width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/divider.gif">
-   </a>
-</div>
-<h1 align="center"><a href="https://sabyasachiseal.com"><img width=7% height=15% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/Hi.gif"/></a> I'm a
-   <a href="https://sabyasachiseal.com">
-   <img align=center width=100% src="https://readme-typing-svg.herokuapp.com?font=Sora&color=%2336BCF7&size=35&center=true&vCenter=true&width=600%&lines=Cloud+Computing+Enthusiast;Cybersecurity+Passionate;Data+Science+Practitioner;AI+%26+ML+Enthusiast;Computer+Science+Undergrad;Tech+Blogger" />
-   </a>
-</h1>
-<div align=center>
-   <a href="https://sabyasachiseal.com" target="_blank">
-   <img align="right" alt="Coding" width=45% height=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/coder2.gif" /></a>
-   <h4>
-      🌱 I’m mostly interested in:
-      <a href="https://sabyasachiseal.com">
-      <img align="center" width=50% height=50% src="https://readme-typing-svg.herokuapp.com?font=Manrope&color=%23F78240&center=true&vCenter=true&width=250%&height=50%&lines=Cloud+Computing;CyberSecurity;Data+Science;AI+ML" /></a>
-      <br>
-      👯 I’m looking to collaborate on:
-      <a href="https://sabyasachiseal.com">
-      <img align="center" width=50% height=50% src="https://readme-typing-svg.herokuapp.com?font=Manrope&color=%23F7BB45&center=true&vCenter=true&width=250%&height=50%&lines=Data+Science;AI+Projects;Web+Apps;Cloud+Deployment;Social+Media+Bots" /></a>
-      <br>
-      💬 Talk to me all about:
-      <a href="https://sabyasachiseal.com">
-      <img align="center" width=50% height=50% src="https://readme-typing-svg.herokuapp.com?font=Manrope&color=%234AF736&center=true&vCenter=true&width=250%&height=50%&lines=My+Projects;Upcoming+Events;New+Technology;New+Ideas;Anything+Technical" /></a>
-   </h4>
-</div>
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img height=50 width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/divider.gif">
-   </a>
-</div>
-<div align="right">
-   <a href="https://sabyasachiseal.com">
-      <h2 align="center"><img alt="Script" width=10% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/script.gif"/>&nbsp;&nbsp;<img width=85% alt="Languages and Tools" src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/languagesandtools.svg"/></a>
-      </h2>
-      <a href="https://sabyasachiseal.com">
-         <img align="left" width=50% alt="Github" src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/coder.gif">
-         <!-- https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/coder.gif -->
-      </a>
-   </a>
-   <p>
-      <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer">
-      <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="12.5%" height="12.5%" /> 
-      </a>
-      <a href="https://cloud.google.com" target="_blank" rel="noreferrer">
-      <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="12.5%" height="12.5%" />
-      </a>
-      <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="12.5%" height="12.5%" />
-      </a>
-      </a>
-   </p>
-   <h2></h2>
-   <p>
-      <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-      <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="12.5%" height="12.5%" />
-      </a>
-      <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="12.5%" height="12.5%" />
-      </a>
-      <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="12.5%" height="12.5%" />
-      </a>
-   </p>
-   <h2></h2>
-   <p>
-      <a href="https://www.python.org" target="_blank" rel="noreferrer">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="12.5%" height="12.5%" />
-      </a>
-      <a href="https://www.java.com" target="_blank" rel="noreferrer">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="12.5%" height="12.5%" />
-      </a>
-      <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="12.5%" height="12.5%" />
-      </a>
-   </p>
-</div>
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img height=50 width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/divider.gif">
-   </a>
-</div>
-<div align="left">
-<a href="https://sabyasachiseal.com">
-<img align="right" width=40% alt="Github" src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/github.gif">
-</a>
-<br>
-<a href="https://sabyasachiseal.com">
-<img width=45% height=100% src="https://img.shields.io/website?down_color=red&down_message=DOWN&label=My%20Website&logo=Github&style=for-the-badge&up_message=RUNNING&url=https%3A%2F%2Fsabyasachiseal.com" />
-</a>
-<br>
-<a href="https://sabyasachiseal.com">
-<img width=45% height=40% src="https://komarev.com/ghpvc/?username=Sabyasachi-Seal&style=for-the-badge&color=blueviolet"/>
-</a>
-<br>
-<a href="https://www.linkedin.com/in/sabyasachi-seal-4461711bb/">
-<img width=45% height=100% src="https://img.shields.io/badge/-Connect With Me-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/sabyasachi-seal-4461711bb/)](https://www.linkedin.com/in/sabyasachi-seal-4461711bb/"/>
-</a>
-<br>
-<a href="https://www.qwiklabs.com/public_profiles/e3e3af1f-e2c8-48b5-ae19-175dee7b6ef5">
-<img width=45% height=100% src="https://img.shields.io/badge/-Google Cloud Badges-ff69b4?style=for-the-badge&logo=googlecloud&logoColor=white&link=https://www.qwiklabs.com/public_profiles/e3e3af1f-e2c8-48b5-ae19-175dee7b6ef5"/>
-</a>
-<br>
-<a href="https://leetcode.com/sabyasachiseal/">
-<img width=45% height=95% src="https://img.shields.io/badge/-LeetCode Profile-yellow?style=for-the-badge&logo=leetcode&logoColor=white&link=https://leetcode.com/sabyasachiseal/"/>
-</a>
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img height=50 width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/divider.gif">
-   </a>
-</div>
-<h2 align="center"><a href="https://sabyasachiseal.com"><img alt="Star" width=20% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/star.gif"><img width=80% alt="My Stats" src="./img/mystats.svg"/></a></h2>
 <div align="center">
-   <a href="https://sabyasachiseal.com">
-   <img src="https://github-readme-stats.vercel.app/api?username=sabyasachi-seal&show_icons=true&locale=en&langs_count=20&count_private=true&theme=radical&layout=compact&hide_border=false&bg_color=000000&border_color=808080" width=49% height=100%/>
-   </a>
-   <a href="https://sabyasachiseal.com">
-   <img src="https://github-readme-streak-stats.herokuapp.com?user=Sabyasachi-Seal&theme=neon-dark&date_format=M%20j%5B%2C%20Y%5D" alt="sabyasachi-seal" width=49% height=100%/>
-   <br/>
-   </a>
-</div>
-<h2></h2>
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img src="https://github-profile-trophy.vercel.app/?username=sabyasachi-seal&no-bg=true&theme=onedark&no-frame=true&title=Commits,MultiLanguage,PullRequest,Repositories,Followers,Stars&column=6" alt="zumrudu-anka" width=200% height=100%/>
-   </a>
-</div>
-<h2></h2>
-<!--   
-   <div align="center">
-       <a href="https://sabyasachiseal.com">
-           <img src="https://github-profile-trophy.vercel.app/?username=sabyasachi-seal&no-bg=true&theme=onedark&no-frame=true&title=Commits,MultiLanguage,PullRequest,Repositories,Stars&column=5" alt="zumrudu-anka" />
-       </a>
-   </div>
-   -->
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Sabyasachi-Seal&theme=redical&hide_border=true" />
-   </a>
-</div>
-<h2></h2>
-<div align=center>
-   <a href="https://sabyasachiseal.com" target="_blank">
-   <img align=center width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/main/3DGraphs/profile-night-rainbow.svg" />
-   </a>
-</div>
-<h2></h2>
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img width=40% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/main/achievements.svg" />
-   <img width=59% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/main/account_summary.svg" />
-   </a>
-</div>
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img height=50 width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/divider.gif">
-   </a>
-</div>
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img align="center" alt="Coding" width=49% height=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/main/img/connected.gif" />
-   </a>
-   <a href="https://sabyasachiseal.com">
-   <img align="center" alt="Coding" width=49% height=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/main/img/code.gif" />
-   </a>
-   <!-- <a href="https://www.linkedin.com/in/sabyasachi-seal-4461711bb/">
-      <img align=center alt="Footer" width=49% src="https://linkedin-github.herokuapp.com/api/render/Sabyasachi%20Seal/Tech%20Enthusiast/Student/Bachelor%20of%20Technology/dark-red/https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F36451386%3Fv%3D4" />
-      </a> -->
-</div>
-<h2></h2>
-<h3 align="center"><a href="https://sabyasachiseal.com"><img width=15% alt="Phone" src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/phone.gif">&nbsp;<img width=80% alt="Wanna Talk?" src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/wannatalk.svg"/></a></h3>
-<div align=center>
-   <!-- <a href="https://www.linkedin.com/in/sabyasachi-seal-4461711bb/">
-      <img align="right" alt="Footer" width=45% src="https://linkedin-github.herokuapp.com/api/render/Sabyasachi%20Seal/Tech%20Enthusiast/Student/Bachelor%20of%20Technology/dark-red/https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F36451386%3Fv%3D4" />
-      </a> -->
-   <a href="mailto:iam.sabyasachi.seal@gmail.com" target="_blank">
-   <img align=center width=100% src="https://readme-typing-svg.herokuapp.com?font=Sora&color=%2336BCF7&center=true&vCenter=true&width=450%&lines=iam.sabyasachi.seal@gmail.com" />
-   <img align=center width=100% src="https://readme-typing-svg.herokuapp.com?font=Sora&color=%232CF7E4&center=true&vCenter=true&width=450%&lines=(%2B91)+891-042-7807" />
-   </a>
-</div>
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img height=50 width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/divider.gif">
-   </a>
-</div>
-<div align=center>
-   <a href="https://www.youtube.com/channel/UC5VBAKQWkYdrALsQ_W8woCg">
-   <img width=100% height=100% align="center" alt="Youtube" src="https://readme-typing-svg.herokuapp.com?font=Sora&color=e3d20c&center=true&vCenter=true&width=450%&lines=Watch+some+of+my+videos+?" />
-   </a>
-   
-<!-- YOUTUBE:START -->
-[![How+to+use+Certificate+Generator+MLSA](https://ytcards.demolab.com/?id=OUAbqdLDTZQ&title=How+to+use+Certificate+Generator+MLSA&background_color=%230d1117&title_color=%2339FF14&timestamp=&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "How+to+use+Certificate+Generator+MLSA")](https://www.youtube.com/watch?v=OUAbqdLDTZQ)
-[![Local+to+Global+101:+How+to+host+your+app+using+Azure+VMs,+NGINX+and+GitHub](https://ytcards.demolab.com/?id=uw5QqM8VByo&title=Local+to+Global+101:+How+to+host+your+app+using+Azure+VMs,+NGINX+and+GitHub&background_color=%230d1117&title_color=%2339FF14&timestamp=&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Local+to+Global+101:+How+to+host+your+app+using+Azure+VMs,+NGINX+and+GitHub")](https://www.youtube.com/watch?v=uw5QqM8VByo)
-[![Load+Balancing+with+Azure+Load+Balancer+and+Azure+Virtual+Machines](https://ytcards.demolab.com/?id=ClaPSzFWqAs&title=Load+Balancing+with+Azure+Load+Balancer+and+Azure+Virtual+Machines&background_color=%230d1117&title_color=%2339FF14&timestamp=&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Load+Balancing+with+Azure+Load+Balancer+and+Azure+Virtual+Machines")](https://www.youtube.com/watch?v=ClaPSzFWqAs)
-[![GitCode+-+Export+from+LeetCode,+CodeChef,+Anywhere+to+GitHub](https://ytcards.demolab.com/?id=VFs-nRr9Gxk&title=GitCode+-+Export+from+LeetCode,+CodeChef,+Anywhere+to+GitHub&background_color=%230d1117&title_color=%2339FF14&timestamp=&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "GitCode+-+Export+from+LeetCode,+CodeChef,+Anywhere+to+GitHub")](https://www.youtube.com/watch?v=VFs-nRr9Gxk)
-[![Neural+Network+That+Can+Read+Handwriting](https://ytcards.demolab.com/?id=DlRw9yoeM90&title=Neural+Network+That+Can+Read+Handwriting&background_color=%230d1117&title_color=%2339FF14&timestamp=&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Neural+Network+That+Can+Read+Handwriting")](https://www.youtube.com/watch?v=DlRw9yoeM90)<!-- YOUTUBE:END -->
+  <a href="https://sabyasachiseal.com">
+    <img width="100%" src="./assets/dino-runner.svg" alt="Sabyasachi Seal — an animated dinosaur jumping through a cloud and DevOps landscape">
+  </a>
 
+  <a href="https://sabyasachiseal.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=700&size=24&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=800&height=50&lines=I+turn+ideas+into+useful+software+%F0%9F%9A%80;Cloud+%E2%80%A2+DevOps+%E2%80%A2+Applied+AI;Build.+Automate.+Break.+Learn.+Repeat.;Always+building+something+worth+sharing" alt="I build useful software across cloud, DevOps, and applied AI">
+  </a>
+
+  <h3>Hey there! <img src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/Hi.gif" width="32" alt="Waving hand"> I build, automate, and share what I learn.</h3>
+
+  <p>
+    <a href="https://github.com/Sabyasachi-Seal?tab=followers"><img src="https://img.shields.io/github/followers/Sabyasachi-Seal?style=for-the-badge&logo=github&label=FOLLOW%20MY%20JOURNEY&labelColor=161b22&color=1f6feb" alt="Follow Sabyasachi Seal on GitHub"></a>
+    <a href="https://github.com/Sabyasachi-Seal?tab=repositories&q=&type=&language=&sort=stargazers"><img src="https://img.shields.io/github/stars/Sabyasachi-Seal?style=for-the-badge&logo=github&label=ALL%20PROJECT%20STARS&labelColor=161b22&color=8b5cf6" alt="Combined stars across all 81 public repositories"></a>
+    <img src="https://komarev.com/ghpvc/?username=Sabyasachi-Seal&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" alt="GitHub profile views">
+  </p>
+
+  <p>
+    <a href="https://sabyasachiseal.com"><img src="https://img.shields.io/badge/Explore%20My%20Portfolio-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+    <a href="https://www.linkedin.com/in/sabyasachi-seal-4461711bb/"><img src="https://img.shields.io/badge/Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+    <a href="https://resume.sabyasachiseal.com"><img src="https://img.shields.io/badge/My%20Resume-2EA043?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"></a>
+  </p>
 </div>
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img height=50 width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/divider.gif">
-   </a>
+
+---
+
+## <img src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/Hi.gif" width="30" alt="Hello"> A little about me
+
+<img align="right" width="34%" src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/coder2.gif" alt="Developer working at dual monitors">
+
+```yaml
+name: Sabyasachi Seal
+location: India
+focus: [Cloud, DevOps, Applied AI]
+currently_learning: Production AI systems
+loves_building: Developer tools and automation
+open_to: Collaboration and exciting ideas
+```
+
+**I turn cloud infrastructure, LLM workflows, and repetitive tasks into useful systems.** I enjoy experimenting with new technology, building tools that solve real problems, and sharing the journey through code, blogs, and videos.
+
+- 🚀 **What drives me:** learning by building and making complex things simpler.
+- 🤝 **Let’s collaborate on:** cloud, AI/ML, DevOps, and developer tools.
+- ✍️ **Find me beyond GitHub:** [Medium](https://medium.com/@yoboy907) · [YouTube](https://www.youtube.com/channel/UC5VBAKQWkYdrALsQ_W8woCg) · [Portfolio](https://sabyasachiseal.com).
+- ⚡ **My motto:** *Build. Automate. Break. Learn. Repeat.*
+
+<br clear="right">
+
+---
+
+## 📊 My GitHub at a glance
+
+<div align="center">
+  <img width="49%" height="195" src="https://github-readme-stats.vercel.app/api?username=Sabyasachi-Seal&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="Sabyasachi's GitHub statistics">
+  <img width="49%" height="195" src="https://streak-stats.demolab.com/?user=Sabyasachi-Seal&theme=tokyonight&hide_border=true" alt="Sabyasachi's GitHub contribution streak">
+  <br><br>
+  <img width="42%" height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sabyasachi-Seal&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Sabyasachi's most-used programming languages">
 </div>
-<div align=center>
-   <a href="[https://www.youtube.com/channel/UC5VBAKQWkYdrALsQ_W8woCg](https://medium.com/@yoboy907)">
-   <img width=100% height=100% align="center" alt="Youtube" src="https://readme-typing-svg.herokuapp.com?font=Sora&color=%3452eb&center=true&vCenter=true&width=450%&lines=Maybe+read+some+of+my+blogs+?" />
-   </a>
-   <div align=left>
-<table>
-   <tr>
-      <th>Title</th>
-      <th>Link</th>
-      <th>Categories</th>
-   </tr>
-<!-- BLOG-POST-LIST:START --><tr><td>Bedrock AgentCore: Production Agents, Zero Sweat💫</td><td><a href=https://medium.com/@yoboy907/bedrock-agentcore-production-agents-zero-sweat-463857edcb4c?source=rss-440d4323ee2------2>Medium</a></td><td><code>artificial-intelligence, aws, ai, amazon-bedrock</code></td></tr>
-<tr><td>Dodging Downtime with AWS DevOps Agent🚀</td><td><a href=https://medium.com/@yoboy907/dodging-downtime-with-aws-devops-agent-b1a8a96ec9f5?source=rss-440d4323ee2------2>Medium</a></td><td><code>aws, outage, aws-devops-agent, devops</code></td></tr>
-<tr><td>Developing Self-Healing and Auto-Maintaining EC2 Instances Like a Chill Guy💯</td><td><a href=https://medium.com/@yoboy907/developing-self-healing-and-auto-maintaining-ec2-instances-like-a-chill-guy-65d8959576b2?source=rss-440d4323ee2------2>Medium</a></td><td><code>devops, cloud-computing, technology, automation, aws</code></td></tr>
-<tr><td>How to Brick a Billion Devices: A Microsoft-CrowdStrike Symphony🚀</td><td><a href=https://medium.com/@yoboy907/how-to-brick-a-billion-devices-a-microsoft-crowdstrike-symphony-73dae61779bb?source=rss-440d4323ee2------2>Medium</a></td><td><code>airlines, information-technology, microsoft, windows, healthcare</code></td></tr>
-<tr><td>CloudWatch Chronicles: Unleashing the Jedi Mind Tricks of Anomaly Detection🚀</td><td><a href=https://medium.com/@yoboy907/unveiling-anomaly-detection-transforming-log-analysis-with-amazon-cloudwatch-491fe8c1113b?source=rss-440d4323ee2------2>Medium</a></td><td><code>machine-learning, technology, artificial-intelligence, cloud-computing, aws</code></td></tr>
+
+---
+
+## 🚀 Things I’ve built
+
+### 🏆 Certificate Generator MLSA
+
+<a href="https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA">
+  <img align="right" width="43%" src="https://github.com/user-attachments/assets/e53cf703-a1c4-4968-a238-2b34d494a89c" alt="Certificate Generator MLSA web application">
+</a>
+
+**Turn a participant list into personalized certificates—then email them automatically.**
+
+A practical event-automation tool that grew into my most-starred project, built for Microsoft Learn Student Ambassador events.
+
+`Python` `HTML/CSS` `Automation`
+
+**[Explore the project →](https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA)**
+
+<br clear="right">
+
+### More projects worth exploring
+
+<div align="center">
+  <a href="https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sabyasachi-Seal&repo=Certificate-Generator-MLSA&theme=tokyonight&hide_border=true&description_lines_count=2" alt="Certificate Generator MLSA repository"></a>
+  <a href="https://github.com/Sabyasachi-Seal/GitCode"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sabyasachi-Seal&repo=GitCode&theme=tokyonight&hide_border=true&description_lines_count=2" alt="GitCode repository"></a>
+  <br><br>
+  <a href="https://github.com/Sabyasachi-Seal/ResumeShortlistAI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sabyasachi-Seal&repo=ResumeShortlistAI&theme=tokyonight&hide_border=true&description_lines_count=2" alt="ResumeShortlistAI repository"></a>
+  <a href="https://github.com/Sabyasachi-Seal/InfluenceLens"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sabyasachi-Seal&repo=InfluenceLens&theme=tokyonight&hide_border=true&description_lines_count=2" alt="InfluenceLens repository"></a>
+</div>
+
+| Automation & utilities | What it does |
+| --- | --- |
+| **[Repository Views](https://github.com/Sabyasachi-Seal/Repository_Views)** | Automated repository traffic reports and graphs using GitHub Actions and the GitHub API. |
+| **[Amazon Price Drop Alert](https://github.com/Sabyasachi-Seal/AmazonPriceDropAlert)** | Tracks product prices and sends an email alert when a price falls. |
+| **[InfluenceLens](https://github.com/Sabyasachi-Seal/InfluenceLens)** | Reviews influencer content against brand briefs using Gemini, LlamaIndex, and FastAPI. |
+
+<p align="center"><a href="https://github.com/Sabyasachi-Seal?tab=repositories"><strong>There’s plenty more—explore all my repositories →</strong></a></p>
+
+---
+
+## 🧰 My favorite tools
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,python,ts,js,java,react,nextjs,nodejs,fastapi,flask,docker,linux,githubactions,git&perline=8" alt="AWS, Azure, Google Cloud, Python, TypeScript, JavaScript, Java, React, Next.js, Node.js, FastAPI, Flask, Docker, Linux, GitHub Actions, and Git">
+  <br><br>
+  <strong>Cloud architecture · CI/CD · Developer automation · LLM workflows · Full-stack applications</strong>
+</div>
+
+---
+
+## ✍️ Fresh from my keyboard
+
+**Cloud, DevOps, AI, and lessons learned while building.** Follow along on [Medium](https://medium.com/@yoboy907) for the full story.
+
+<!-- BLOG-POST-LIST:START -->
+- [Bedrock AgentCore: Production Agents, Zero Sweat💫](https://medium.com/@yoboy907/bedrock-agentcore-production-agents-zero-sweat-463857edcb4c?source=rss-440d4323ee2------2)
+- [Dodging Downtime with AWS DevOps Agent🚀](https://medium.com/@yoboy907/dodging-downtime-with-aws-devops-agent-b1a8a96ec9f5?source=rss-440d4323ee2------2)
+- [Developing Self-Healing and Auto-Maintaining EC2 Instances Like a Chill Guy💯](https://medium.com/@yoboy907/developing-self-healing-and-auto-maintaining-ec2-instances-like-a-chill-guy-65d8959576b2?source=rss-440d4323ee2------2)
+- [How to Brick a Billion Devices: A Microsoft-CrowdStrike Symphony🚀](https://medium.com/@yoboy907/how-to-brick-a-billion-devices-a-microsoft-crowdstrike-symphony-73dae61779bb?source=rss-440d4323ee2------2)
 <!-- BLOG-POST-LIST:END -->
 
-</table>
-   </div>
+### 🎥 Prefer watching instead?
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=uw5QqM8VByo"><img width="32%" src="https://ytcards.demolab.com/?id=uw5QqM8VByo&title=Local%20to%20Global%20101&background_color=%230d1117&title_color=%2358a6ff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=8" alt="Local to Global 101 video"></a>
+  <a href="https://www.youtube.com/watch?v=ClaPSzFWqAs"><img width="32%" src="https://ytcards.demolab.com/?id=ClaPSzFWqAs&title=Load%20Balancing%20with%20Azure&background_color=%230d1117&title_color=%2358a6ff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=8" alt="Load Balancing with Azure video"></a>
+  <a href="https://www.youtube.com/watch?v=VFs-nRr9Gxk"><img width="32%" src="https://ytcards.demolab.com/?id=VFs-nRr9Gxk&title=GitCode%20Walkthrough&background_color=%230d1117&title_color=%2358a6ff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=8" alt="GitCode walkthrough video"></a>
+  <p><a href="https://www.youtube.com/channel/UC5VBAKQWkYdrALsQ_W8woCg"><strong>Subscribe and explore more videos →</strong></a></p>
 </div>
 
+---
 
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img height=50 width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/divider.gif">
-   </a>
+## 🐍 Watch my contributions come alive
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/github-snake.svg">
+    <img alt="Snake animation moving through Sabyasachi's GitHub contribution grid" src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/github-snake.svg" width="100%">
+  </picture>
+
+  <details>
+    <summary><strong>See my 3D contribution graph</strong></summary>
+    <br>
+    <img src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/main/3DGraphs/profile-night-rainbow.svg" alt="Three-dimensional GitHub contribution graph" width="100%">
+  </details>
 </div>
-<div align=center>            
-   <a href="https://sabyasachiseal.com">
-   <img width=100% height=100% align="center" alt="Coding" src="https://readme-typing-svg.herokuapp.com?font=Sora&color=a6129c&center=true&vCenter=true&width=450%&lines=Watch+a+Snake+eat+my+contributions+!" />
-   <img align="center" alt="Snake" width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/github-snake.svg" />
-   </a>
+
+---
+
+## 💜 Join the journey
+
+<div align="center">
+  <h3>Good software gets better when people build and learn together.</h3>
+  <p>Follow for cloud experiments, automation projects, AI builds, and practical engineering notes.</p>
+  <a href="https://github.com/Sabyasachi-Seal?tab=followers"><img src="https://img.shields.io/github/followers/Sabyasachi-Seal?style=for-the-badge&logo=github&label=FOLLOW%20%40SABYASACHI-SEAL&labelColor=161b22&color=8b5cf6" alt="Follow Sabyasachi Seal on GitHub"></a>
+  <br><br>
+  <a href="https://github.com/Sabyasachi-Seal?tab=followers">
+    <img src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/main/followers.svg" alt="The amazing community following Sabyasachi on GitHub" width="100%">
+  </a>
+  <p><strong>Star a project you find useful, open an issue with an idea, or just say hello.</strong></p>
 </div>
-<!--https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/github-snake.svg-->
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img height=50 width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/divider.gif">
-   </a>
+
+---
+
+<div align="center">
+  <h2>Have an idea? Let’s build something useful. 🚀</h2>
+  <p>
+    <a href="mailto:iam.sabyasachi.seal@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Sabyasachi"></a>
+    <a href="https://www.linkedin.com/in/sabyasachi-seal-4461711bb/"><img src="https://img.shields.io/badge/Let's%20Talk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Talk with Sabyasachi on LinkedIn"></a>
+  </p>
+  <p><em>Trying to be better every day.</em></p>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=gradient&customColorList=12,17,24&section=footer" alt="Colorful footer">
 </div>
-<!-- <div align=center>
-   <iframe
-       title="Inline Frame Example"
-       width="100%"
-       src="https://sabyasachi-seal.github.io/ChromeDinoGame/">
-   </iframe>
-   </div> -->
-<div align=center>            
-   <a href="https://sabyasachiseal.com">
-   <img width=100% height=100% align="center" alt="Coding" src="https://readme-typing-svg.herokuapp.com?font=Sora&color=e3d20c&center=true&vCenter=true&width=450%&lines=Shoutout+to+my+followers+!!!" />
-   <img width=100% height=100% align="center" alt="Followers" src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/main/followers.svg" />
-   </a>
-</div>
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img height=50 width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/divider.gif">
-   </a>
-</div>
-<div align=center>
-   <a href="https://sabyasachiseal.com">            
-   <img align="center" alt="Coding Habits" width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/main/codehabits.svg" />
-   </a>
-</div>
-<!-- <h2></h2>
-<div align=center>
-   <a href="https://sabyasachiseal.com">            
-   <img align="center" alt="Activity" width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/main/activity.svg" />
-   </a>
-</div> -->
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img height=50 width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/divider.gif">
-   </a>
-</div>
-<div align=center>   
-   <a href="https://sabyasachiseal.com/">
-   <img width=100% align="center" alt="Coding" src="https://readme-typing-svg.herokuapp.com?font=Sora&color=e91e63&center=true&vCenter=true&width=350%&lines=Check+out+my+website+!" />        
-   <img align="center" alt="Website Stats" width=100% height=50% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/main/website.svg" />
-   <img align="center" width=95% alt="Website Thumbnail" width=100% height=50% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/thumbnail.png" />
-   </a>
-</div>
-<h2></h2>
-<div align=center>
-   <a href="https://open.spotify.com/embed/playlist/73JrRdB8AjHDGRP9lNvZam?utm_source=generator&theme=0">
-      <img width=100% height=100% align="center" alt="Coding" src="https://readme-typing-svg.herokuapp.com?font=Sora&color=ff5722&center=true&vCenter=true&width=550%&lines=Wanna+listen+to+the+best+playlist+ever?" /> 
-      <img align="right" alt="" width=100% src="https://spotify-github-profile.vercel.app/api/view?uid=31rovcoqi44ew75t535jlndsain4&cover_image=true&theme=novatorem&bar_color=53b14f&bar_color_cover=true" />
-      <!-- <img align="right" alt="Spotify Now Playing" width=100% src="https://spotify-github-profile.vercel.app/api/view?uid=31rovcoqi44ew75t535jlndsain4&cover_image=true&theme=novatorem&bar_color=53b14f&bar_color_cover=true" /> -->
-      <!-- <img align="right" alt="Spotify Now Playing" width=100% src="https://spotify-github-profile.vercel.app/api/view?uid=31rovcoqi44ew75t535jlndsain4&cover_image=true&theme=novatorem&bar_color=53b14f&bar_color_cover=true" onerror="if (this.src != 'error.jpg') this.src = 'https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/default2.svg';"> -->
-      <!--       <object data="https://i.pinimg.com/236x/76/43/87/76438705a64be6a4f4705c81c53d392f.jpg">
-         <img width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/default2.svg" />
-         </object> -->
-   </a>
-</div>
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img align="center" alt="Footer" width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/footer.svg"/>
-   <!-- <img align="center" alt="Footer" width=100% src="img/footer.svg" /> -->
-</div>
-<!-- <div align=center>   
-   <a href="https://www.linkedin.com/in/sabyasachi-seal-4461711bb/">
-   <img align="left" alt="Footer" width=100% src="https://linkedin-github.herokuapp.com/api/render/Sabyasachi%20Seal/Tech%20Enthusiast/Student/Bachelor%20of%20Technology/dark-red/https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F36451386%3Fv%3D4" />
-   </a>
-   </div> -->
-<div align=center>
-   <a href="https://sabyasachiseal.com">
-   <img height=50 width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/divider.gif">
-   </a>
-</div>
-<!-- <div align=center>
-   <object data="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/footer.svg" height=180 width="100%">
-       <embed src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/footer.svg" width="100%"></embed><img width=100% src="https://raw.githubusercontent.com/Sabyasachi-Seal/Sabyasachi-Seal/ouput/default2.svg"/>
-   </object>
-   </div> -->
-<!-- <iframe src="https://open.spotify.com/embed/playlist/73JrRdB8AjHDGRP9lNvZam?utm_source=generator&theme=0" width="100%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe> -->
-<!-- <embed src="https://sabyasachi-seal.github.io/ChromeDinoGame/"
-   width=100%
-   height=200/> -->

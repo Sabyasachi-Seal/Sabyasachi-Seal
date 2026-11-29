@@ -1,32 +1,27 @@
-name: Metrics
+name: Update profile metrics
 
 on:
-  # push:
-  #   branches:
-  #     - main
   schedule:
     - cron: "30 0 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: false
+
 jobs:
-  build:
+  update:
     runs-on: ubuntu-latest
-    name: Main Workflow 
     steps:
-      - name: Checkout
-        uses: actions/checkout@v2
-      # - name: Most used (with details)
-      #   uses: lowlighter/metrics@latest
-      #   with:
-      #     filename: metrics.plugin.languages.details.svg
-      #     token: ${{ secrets.ACTIONS_TOKEN }}
-      #     base: ""
-      #     plugin_languages: yes
-      #     plugin_languages_details: bytes-size, percentage
-      #     plugin_languages_ignored: javascript
-      #     plugin_languages_colors: 0:#00ff00, 1:#ff0000, 2:#0000ff, 3:#ffff00, 4:#00ffff, 5:#ff00ff, 6:#ffffff, 7:#000000
-      #     plugin_languages_limit: 10
-      - name: Code Habits
+      - name: Check out profile
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Generate code habits
         uses: lowlighter/metrics@latest
         with:
           filename: codehabits.svg
@@ -39,7 +34,8 @@ jobs:
           plugin_habits_trim: yes
           plugin_habits_charts: no
           plugin_habits_facts: yes
-      - name: Followers
+
+      - name: Generate followers card
         uses: lowlighter/metrics@latest
         with:
           filename: followers.svg
@@ -48,28 +44,8 @@ jobs:
           plugin_people: yes
           plugin_people_limit: 100
           plugin_people_types: followers
-      - name: Recent Activity
-        uses: lowlighter/metrics@latest
-        with:
-          filename: activity.svg
-          token: ${{ secrets.ACTIONS_TOKEN }}
-          base: ""
-          plugin_activity: no
-          plugin_activity_limit: 3
-          plugin_activity_load: 999
-          plugin_activity_days: 10
-          plugin_activity_visibility: all
-          plugin_activity_filter: all
-      # - name: License Activity
-      #   uses: lowlighter/metrics@latest
-      #   with:
-      #     filename: licenses.svg
-      #     token: ${{ secrets.ACTIONS_TOKEN }}
-      #     base: ""
-      #     plugin_licenses: yes
-      #     repo: ${{ github.repository }}
-      #     plugin_licenses_setup: npm ci
-      - name: Achivements
+
+      - name: Generate achievements card
         uses: lowlighter/metrics@latest
         with:
           filename: achievements.svg
@@ -78,17 +54,8 @@ jobs:
           plugin_achievements: yes
           plugin_achievements_display: compact
           plugin_achievements_threshold: X
-      # - name: GitHub Skyline
-      #   uses: lowlighter/metrics@latest
-      #   with:
-      #     filename: skyline.svg
-      #     token: NOT_NEEDED
-      #     base: ""
-      #     plugin_skyline: yes
-      #     plugin_skyline_frames: 5
-      #     plugin_skyline_quality: 0.5
-      #     plugin_skyline_compatibility: no
-      - name: Website
+
+      - name: Generate website metrics
         uses: lowlighter/metrics@latest
         with:
           filename: website.svg
@@ -98,16 +65,11 @@ jobs:
           plugin_pagespeed_screenshot: no
           plugin_pagespeed_token: ${{ secrets.PAGESPEED_TOKEN }}
           plugin_pagespeed_url: https://sabyasachiseal.com/
-      - name: Overall Account Summary
+
+      - name: Generate account summary
         uses: lowlighter/metrics@latest
         with:
           filename: account_summary.svg
           token: ${{ secrets.ACTIONS_TOKEN }}
           base: header, repositories
           plugin_traffic: yes
-
-
-      
-
-
-

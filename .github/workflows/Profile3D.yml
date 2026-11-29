@@ -1,23 +1,42 @@
-name: Contribution Graph
+name: Update contribution graph
+
 on:
   schedule:
-  - cron: "0 */3 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-graph
+  cancel-in-progress: false
+
 jobs:
-  build:
+  update:
     runs-on: ubuntu-latest
-    name: Main Workflow
     steps:
-      - uses: actions/checkout@v2
-      - uses:  Sabyasachi-Seal/3DContributionGraph@CustomFolderV3
+      - name: Check out profile
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Generate contribution graph
+        uses: Sabyasachi-Seal/3DContributionGraph@CustomFolderV3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-      - name: Commit & Push
+
+      - name: Commit graph changes
         run: |
-          git config user.name Sabyasachi Seal
-          git config user.email yoboy907@gmail.com
-          git pull
-          git add -A .
-          git commit -m "Update 3D Graph"
+          if [ -z "$(git status --porcelain -- 3DGraphs)" ]; then
+            echo "No contribution graph changes."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 3DGraphs
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: update contribution graph"
           git push
