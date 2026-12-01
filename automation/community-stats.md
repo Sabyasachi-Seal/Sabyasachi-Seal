@@ -1,13 +1,13 @@
 # Community snapshot
 
-> Automated public-data snapshot for **2026-11-30 (UTC)**.
+> Automated public-data snapshot for **2026-12-01 (UTC)**.
 
 | Public metric | Current value |
 | --- | ---: |
 | Followers | 1,213 |
-| Public repositories | 81 |
-| Original repositories | 53 |
-| Combined repository stars | 422 |
+| Public repositories | 80 |
+| Original repositories | 52 |
+| Combined repository stars | 421 |
 | Repository forks | 121 |
 
 ## Most-starred repositories
