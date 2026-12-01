@@ -1,19 +1,19 @@
-# Project spotlight · 2026-11-29
+# Project spotlight · 2026-12-01
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [GCP-Certificate](https://github.com/Sabyasachi-Seal/GCP-Certificate)
+## [pluckcart-erp-docker](https://github.com/Sabyasachi-Seal/pluckcart-erp-docker)
 
-Certificate Generator and Mailer for Google Cloud Events
+Run ERPNext with Docker — a compose setup with MariaDB, Redis and workers, ready for the PluckCart ERP stack
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | HTML |
-| Stars | 15 |
-| Forks | 8 |
+| Primary language | Python |
+| Stars | 1 |
+| Forks | 0 |
 | Open issues | 0 |
-| Last repository update | 2023-12-26 |
+| Last repository update | 2023-12-05 |
 
-**Topics:** `automation` `certificate` `gcp` `python`
+**Topics:** `devops` `docker` `docker-compose` `erpnext` `frappe` `infrastructure` `mariadb` `python` `redis` `self-hosted`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/GCP-Certificate)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/pluckcart-erp-docker)
