@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-01
+# Project spotlight · 2026-12-02
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [pluckcart-erp-docker](https://github.com/Sabyasachi-Seal/pluckcart-erp-docker)
+## [google-portfolio](https://github.com/Sabyasachi-Seal/google-portfolio)
 
-Run ERPNext with Docker — a compose setup with MariaDB, Redis and workers, ready for the PluckCart ERP stack
+A portfolio that looks like Google Search — Next.js, TypeScript, Three.js and the Gemini API, with results for projects and experience
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | Python |
+| Primary language | TypeScript |
 | Stars | 1 |
 | Forks | 0 |
-| Open issues | 0 |
-| Last repository update | 2023-12-05 |
+| Open issues | 1 |
+| Last repository update | 2026-12-01 |
 
-**Topics:** `devops` `docker` `docker-compose` `erpnext` `frappe` `infrastructure` `mariadb` `python` `redis` `self-hosted`
+**Topics:** `gemini` `google` `nextjs` `portfolio` `react` `sass` `seo` `threejs` `typescript` `vercel`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/pluckcart-erp-docker)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/google-portfolio)
