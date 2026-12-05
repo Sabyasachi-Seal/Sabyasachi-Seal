@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-02
+# Project spotlight · 2026-12-05
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [google-portfolio](https://github.com/Sabyasachi-Seal/google-portfolio)
+## [sabyasachi-seal.github.io](https://github.com/Sabyasachi-Seal/sabyasachi-seal.github.io)
 
-A portfolio that looks like Google Search — Next.js, TypeScript, Three.js and the Gemini API, with results for projects and experience
+My personal portfolio — a hand-built HTML, CSS and JavaScript site for projects, experience and writing, live on GitHub Pages
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | TypeScript |
-| Stars | 1 |
-| Forks | 0 |
-| Open issues | 1 |
-| Last repository update | 2026-12-01 |
+| Primary language | JavaScript |
+| Stars | 9 |
+| Forks | 1 |
+| Open issues | 0 |
+| Last repository update | 2025-02-25 |
 
-**Topics:** `gemini` `google` `nextjs` `portfolio` `react` `sass` `seo` `threejs` `typescript` `vercel`
+**Topics:** `css` `frontend` `github-pages` `html` `javascript` `personal-website` `portfolio` `responsive-design` `resume` `web-development`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/google-portfolio)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/sabyasachi-seal.github.io)
