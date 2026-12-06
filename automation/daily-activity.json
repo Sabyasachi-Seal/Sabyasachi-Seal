@@ -6,10 +6,18 @@
       ],
       "message": "chore: automated followers refresh [1/4]",
       "task": "followers"
+    },
+    {
+      "files": [
+        "automation/repository-digest.md"
+      ],
+      "message": "chore: automated repository-digest refresh [2/4]",
+      "task": "repository-digest"
     }
   ],
   "completedTasks": [
-    "followers"
+    "followers",
+    "repository-digest"
   ],
   "date": "2026-12-06",
   "plannedTasks": [
