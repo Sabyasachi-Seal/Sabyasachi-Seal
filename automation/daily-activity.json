@@ -13,11 +13,19 @@
       ],
       "message": "chore: automated repository-digest refresh [2/4]",
       "task": "repository-digest"
+    },
+    {
+      "files": [
+        "automation/community-stats.md"
+      ],
+      "message": "chore: automated community-stats refresh [3/4]",
+      "task": "community-stats"
     }
   ],
   "completedTasks": [
     "followers",
-    "repository-digest"
+    "repository-digest",
+    "community-stats"
   ],
   "date": "2026-12-06",
   "plannedTasks": [
