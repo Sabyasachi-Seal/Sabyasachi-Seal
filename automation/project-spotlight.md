@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-05
+# Project spotlight · 2026-12-06
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [sabyasachi-seal.github.io](https://github.com/Sabyasachi-Seal/sabyasachi-seal.github.io)
+## [WK-Assignment](https://github.com/Sabyasachi-Seal/WK-Assignment)
 
-My personal portfolio — a hand-built HTML, CSS and JavaScript site for projects, experience and writing, live on GitHub Pages
+A written answer to a backend assignment — REST endpoints, pagination, search, caching and PostgreSQL schema trade-offs
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | JavaScript |
-| Stars | 9 |
-| Forks | 1 |
+| Primary language | Multiple technologies |
+| Stars | 3 |
+| Forks | 0 |
 | Open issues | 0 |
-| Last repository update | 2025-02-25 |
+| Last repository update | 2024-01-17 |
 
-**Topics:** `css` `frontend` `github-pages` `html` `javascript` `personal-website` `portfolio` `responsive-design` `resume` `web-development`
+**Topics:** `api-design` `backend` `caching` `documentation` `interview` `postgresql` `rest-api` `scalability` `sql` `system-design`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/sabyasachi-seal.github.io)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/WK-Assignment)
