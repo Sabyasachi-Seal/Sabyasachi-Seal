@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-06
+# Project spotlight · 2026-12-08
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [WK-Assignment](https://github.com/Sabyasachi-Seal/WK-Assignment)
+## [Tic-Tac-Toe-AI-Visualized](https://github.com/Sabyasachi-Seal/Tic-Tac-Toe-AI-Visualized)
 
-A written answer to a backend assignment — REST endpoints, pagination, search, caching and PostgreSQL schema trade-offs
+Tic-tac-toe with an unbeatable minimax AI — a Tkinter GUI that makes the search visible, move by move
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | Multiple technologies |
-| Stars | 3 |
+| Primary language | Python |
+| Stars | 5 |
 | Forks | 0 |
 | Open issues | 0 |
-| Last repository update | 2024-01-17 |
+| Last repository update | 2022-01-05 |
 
-**Topics:** `api-design` `backend` `caching` `documentation` `interview` `postgresql` `rest-api` `scalability` `sql` `system-design`
+**Topics:** `algorithms` `artificial-intelligence` `desktop-app` `game` `gui` `minimax` `python` `python3` `tic-tac-toe` `tkinter`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/WK-Assignment)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/Tic-Tac-Toe-AI-Visualized)
