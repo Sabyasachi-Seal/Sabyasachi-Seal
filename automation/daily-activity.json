@@ -6,10 +6,18 @@
       ],
       "message": "chore: automated followers refresh [1/2]",
       "task": "followers"
+    },
+    {
+      "files": [
+        "automation/community-stats.md"
+      ],
+      "message": "chore: automated community-stats refresh [2/2]",
+      "task": "community-stats"
     }
   ],
   "completedTasks": [
-    "followers"
+    "followers",
+    "community-stats"
   ],
   "date": "2026-12-09",
   "plannedTasks": [
