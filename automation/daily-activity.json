@@ -6,10 +6,18 @@
       ],
       "message": "chore: automated followers refresh [1/2]",
       "task": "followers"
+    },
+    {
+      "files": [
+        "automation/project-spotlight.md"
+      ],
+      "message": "chore: automated project-spotlight refresh [2/2]",
+      "task": "project-spotlight"
     }
   ],
   "completedTasks": [
-    "followers"
+    "followers",
+    "project-spotlight"
   ],
   "date": "2026-12-10",
   "plannedTasks": [

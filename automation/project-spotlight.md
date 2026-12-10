@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-08
+# Project spotlight · 2026-12-10
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [Tic-Tac-Toe-AI-Visualized](https://github.com/Sabyasachi-Seal/Tic-Tac-Toe-AI-Visualized)
+## [AIML-Training-Assignments](https://github.com/Sabyasachi-Seal/AIML-Training-Assignments)
 
-Tic-tac-toe with an unbeatable minimax AI — a Tkinter GUI that makes the search visible, move by move
+Hands-on AI/ML internship assignments in Jupyter — pandas, seaborn and model-building exercises that turn raw data into predictions
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | Python |
-| Stars | 5 |
+| Primary language | Jupyter Notebook |
+| Stars | 2 |
 | Forks | 0 |
 | Open issues | 0 |
-| Last repository update | 2022-01-05 |
+| Last repository update | 2023-08-07 |
 
-**Topics:** `algorithms` `artificial-intelligence` `desktop-app` `game` `gui` `minimax` `python` `python3` `tic-tac-toe` `tkinter`
+**Topics:** `ai` `artificial-intelligence` `assignments` `data-science` `deep-learning` `internship` `jupyter-notebook` `machine-learning` `neural-networks` `python`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/Tic-Tac-Toe-AI-Visualized)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/AIML-Training-Assignments)
