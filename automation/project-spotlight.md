@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-10
+# Project spotlight · 2026-12-12
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [AIML-Training-Assignments](https://github.com/Sabyasachi-Seal/AIML-Training-Assignments)
+## [GitCode](https://github.com/Sabyasachi-Seal/GitCode)
 
-Hands-on AI/ML internship assignments in Jupyter — pandas, seaborn and model-building exercises that turn raw data into predictions
+Turn your coding grind into a portfolio — Selenium automation that pulls LeetCode and CodeChef solutions and commits them to GitHub
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | Jupyter Notebook |
-| Stars | 2 |
-| Forks | 0 |
-| Open issues | 0 |
-| Last repository update | 2023-08-07 |
+| Primary language | Python |
+| Stars | 35 |
+| Forks | 21 |
+| Open issues | 1 |
+| Last repository update | 2023-12-29 |
 
-**Topics:** `ai` `artificial-intelligence` `assignments` `data-science` `deep-learning` `internship` `jupyter-notebook` `machine-learning` `neural-networks` `python`
+**Topics:** `automation` `backup` `cli` `codechef` `git` `github` `leetcode` `oauth` `python` `selenium` `web-scraping`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/AIML-Training-Assignments)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/GitCode)
