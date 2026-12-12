@@ -1,20 +1,20 @@
 # Community snapshot
 
-> Automated public-data snapshot for **2026-12-09 (UTC)**.
+> Automated public-data snapshot for **2026-12-12 (UTC)**.
 
 | Public metric | Current value |
 | --- | ---: |
 | Followers | 1,213 |
 | Public repositories | 80 |
 | Original repositories | 52 |
-| Combined repository stars | 422 |
+| Combined repository stars | 421 |
 | Repository forks | 122 |
 
 ## Most-starred repositories
 
 | Repository | Stars | Forks |
 | --- | ---: | ---: |
-| [Certificate-Generator-MLSA](https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA) | 75 | 47 |
+| [Certificate-Generator-MLSA](https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA) | 74 | 47 |
 | [GitCode](https://github.com/Sabyasachi-Seal/GitCode) | 35 | 21 |
 | [Sabyasachi-Seal](https://github.com/Sabyasachi-Seal/Sabyasachi-Seal) | 33 | 16 |
 | [AmazonPriceDropAlert](https://github.com/Sabyasachi-Seal/AmazonPriceDropAlert) | 16 | 2 |
