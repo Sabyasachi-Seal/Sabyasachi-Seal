@@ -6,41 +6,17 @@
       ],
       "message": "chore: automated followers refresh [1/4]",
       "task": "followers"
-    },
-    {
-      "files": [
-        "automation/community-stats.md"
-      ],
-      "message": "chore: automated community-stats refresh [2/4]",
-      "task": "community-stats"
-    },
-    {
-      "files": [
-        "automation/project-spotlight.md"
-      ],
-      "message": "chore: automated project-spotlight refresh [3/4]",
-      "task": "project-spotlight"
-    },
-    {
-      "files": [
-        "automation/repository-digest.md"
-      ],
-      "message": "chore: automated repository-digest refresh [4/4]",
-      "task": "repository-digest"
     }
   ],
   "completedTasks": [
-    "followers",
-    "community-stats",
-    "project-spotlight",
-    "repository-digest"
+    "followers"
   ],
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "plannedTasks": [
     "followers",
+    "repository-digest",
     "community-stats",
-    "project-spotlight",
-    "repository-digest"
+    "project-spotlight"
   ],
   "targetCommits": 4,
   "user": "Sabyasachi-Seal",
