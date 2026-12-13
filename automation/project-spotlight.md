@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-12
+# Project spotlight · 2026-12-13
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [GitCode](https://github.com/Sabyasachi-Seal/GitCode)
+## [QwiklabsProgressTracker](https://github.com/Sabyasachi-Seal/QwiklabsProgressTracker)
 
-Turn your coding grind into a portfolio — Selenium automation that pulls LeetCode and CodeChef solutions and commits them to GitHub
+Track Google Cloud Skills Boost progress in one dashboard — badges, labs and completion status on a Node.js and Tailwind app
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | Python |
-| Stars | 35 |
-| Forks | 21 |
-| Open issues | 1 |
-| Last repository update | 2023-12-29 |
+| Primary language | JavaScript |
+| Stars | 5 |
+| Forks | 4 |
+| Open issues | 0 |
+| Last repository update | 2023-10-11 |
 
-**Topics:** `automation` `backup` `cli` `codechef` `git` `github` `leetcode` `oauth` `python` `selenium` `web-scraping`
+**Topics:** `cloud-skills-boost` `dashboard` `docker` `express` `gcp` `javascript` `nodejs` `qwiklabs` `tailwindcss` `tracker` `web-scraping`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/GitCode)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/QwiklabsProgressTracker)
