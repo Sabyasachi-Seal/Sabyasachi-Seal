@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-13
+# Project spotlight · 2026-12-14
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [QwiklabsProgressTracker](https://github.com/Sabyasachi-Seal/QwiklabsProgressTracker)
+## [Repository_Views](https://github.com/Sabyasachi-Seal/Repository_Views)
 
-Track Google Cloud Skills Boost progress in one dashboard — badges, labs and completion status on a Node.js and Tailwind app
+See how many people view each of your GitHub repos — an Actions workflow that collects stats and renders SVG charts
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | JavaScript |
-| Stars | 5 |
+| Primary language | Python |
+| Stars | 15 |
 | Forks | 4 |
-| Open issues | 0 |
-| Last repository update | 2023-10-11 |
+| Open issues | 1 |
+| Last repository update | 2026-11-04 |
 
-**Topics:** `cloud-skills-boost` `dashboard` `docker` `express` `gcp` `javascript` `nodejs` `qwiklabs` `tailwindcss` `tracker` `web-scraping`
+**Topics:** `automation` `badges` `ci` `devops` `github-actions` `github-api` `python` `svg` `view-counter` `workflow`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/QwiklabsProgressTracker)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/Repository_Views)
