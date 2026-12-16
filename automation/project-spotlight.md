@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-14
+# Project spotlight · 2026-12-16
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [Repository_Views](https://github.com/Sabyasachi-Seal/Repository_Views)
+## [CSE-United](https://github.com/Sabyasachi-Seal/CSE-United)
 
-See how many people view each of your GitHub repos — an Actions workflow that collects stats and renders SVG charts
+The official CSE United fest site from Techno Main Salt Lake — React, Tailwind and Firebase in a fast, responsive front end
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | Python |
-| Stars | 15 |
-| Forks | 4 |
-| Open issues | 1 |
-| Last repository update | 2026-11-04 |
+| Primary language | JavaScript |
+| Stars | 2 |
+| Forks | 0 |
+| Open issues | 0 |
+| Last repository update | 2023-05-05 |
 
-**Topics:** `automation` `badges` `ci` `devops` `github-actions` `github-api` `python` `svg` `view-counter` `workflow`
+**Topics:** `college-fest` `create-react-app` `css` `event-website` `firebase` `frontend` `html` `javascript` `react` `tailwindcss` `website`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/Repository_Views)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/CSE-United)
