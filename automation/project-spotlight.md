@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-16
+# Project spotlight · 2026-12-17
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [CSE-United](https://github.com/Sabyasachi-Seal/CSE-United)
+## [Port-IPScanner](https://github.com/Sabyasachi-Seal/Port-IPScanner)
 
-The official CSE United fest site from Techno Main Salt Lake — React, Tailwind and Firebase in a fast, responsive front end
+Find open ports across an IP range in seconds — a small, readable Python socket scanner for network and security checks
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | JavaScript |
-| Stars | 2 |
+| Primary language | Python |
+| Stars | 4 |
 | Forks | 0 |
 | Open issues | 0 |
-| Last repository update | 2023-05-05 |
+| Last repository update | 2022-07-22 |
 
-**Topics:** `college-fest` `create-react-app` `css` `event-website` `firebase` `frontend` `html` `javascript` `react` `tailwindcss` `website`
+**Topics:** `cli` `cybersecurity` `ip-scanner` `network-security` `networking` `port-scanner` `python` `reconnaissance` `security-tools` `sockets`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/CSE-United)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/Port-IPScanner)
