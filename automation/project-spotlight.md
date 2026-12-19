@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-17
+# Project spotlight · 2026-12-19
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [Port-IPScanner](https://github.com/Sabyasachi-Seal/Port-IPScanner)
+## [Certificate-Generator-MLSA](https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA)
 
-Find open ports across an IP range in seconds — a small, readable Python socket scanner for network and security checks
+Generate and email event certificates in bulk from DOCX templates — FastAPI and python-docx automation for MLSA events
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | Python |
-| Stars | 4 |
-| Forks | 0 |
+| Primary language | HTML |
+| Stars | 74 |
+| Forks | 47 |
 | Open issues | 0 |
-| Last repository update | 2022-07-22 |
+| Last repository update | 2025-04-16 |
 
-**Topics:** `cli` `cybersecurity` `ip-scanner` `network-security` `networking` `port-scanner` `python` `reconnaissance` `security-tools` `sockets`
+**Topics:** `automation` `certificate-generator` `email-automation` `events` `fastapi` `mlsa` `openpyxl` `python` `python-docx` `scripting`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/Port-IPScanner)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA)
