@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-19
+# Project spotlight · 2026-12-21
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [Certificate-Generator-MLSA](https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA)
+## [CodingInPython](https://github.com/Sabyasachi-Seal/CodingInPython)
 
-Generate and email event certificates in bulk from DOCX templates — FastAPI and python-docx automation for MLSA events
+Python practice covering OOP, data structures, algorithms and everyday scripting — a workout routine for cleaner code
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | HTML |
-| Stars | 74 |
-| Forks | 47 |
+| Primary language | Python |
+| Stars | 4 |
+| Forks | 1 |
 | Open issues | 0 |
-| Last repository update | 2025-04-16 |
+| Last repository update | 2022-06-30 |
 
-**Topics:** `automation` `certificate-generator` `email-automation` `events` `fastapi` `mlsa` `openpyxl` `python` `python-docx` `scripting`
+**Topics:** `algorithms` `beginner-project` `dsa` `exercises` `learning` `oop` `practice` `python` `python3` `scripting`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/Certificate-Generator-MLSA)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/CodingInPython)
