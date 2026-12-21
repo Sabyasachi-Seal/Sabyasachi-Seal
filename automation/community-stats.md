@@ -1,6 +1,6 @@
 # Community snapshot
 
-> Automated public-data snapshot for **2026-12-19 (UTC)**.
+> Automated public-data snapshot for **2026-12-21 (UTC)**.
 
 | Public metric | Current value |
 | --- | ---: |
