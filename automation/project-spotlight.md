@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-21
+# Project spotlight · 2026-12-23
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [CodingInPython](https://github.com/Sabyasachi-Seal/CodingInPython)
+## [AmazonPriceDropAlert](https://github.com/Sabyasachi-Seal/AmazonPriceDropAlert)
 
-Python practice covering OOP, data structures, algorithms and everyday scripting — a workout routine for cleaner code
+Never miss an Amazon price drop — a Python bot scrapes prices, logs them to CSV and emails you the moment a deal hits
 
 | Project detail | Value |
 | --- | --- |
 | Primary language | Python |
-| Stars | 4 |
-| Forks | 1 |
+| Stars | 16 |
+| Forks | 2 |
 | Open issues | 0 |
-| Last repository update | 2022-06-30 |
+| Last repository update | 2023-07-06 |
 
-**Topics:** `algorithms` `beginner-project` `dsa` `exercises` `learning` `oop` `practice` `python` `python3` `scripting`
+**Topics:** `amazon` `automation` `beautifulsoup` `bot` `csv` `e-commerce` `email-automation` `price-tracker` `python` `web-scraping`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/CodingInPython)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/AmazonPriceDropAlert)
