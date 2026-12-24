@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-23
+# Project spotlight · 2026-12-24
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [AmazonPriceDropAlert](https://github.com/Sabyasachi-Seal/AmazonPriceDropAlert)
+## [ComputerArchitecture-PCC-CS492](https://github.com/Sabyasachi-Seal/ComputerArchitecture-PCC-CS492)
 
-Never miss an Amazon price drop — a Python bot scrapes prices, logs them to CSV and emails you the moment a deal hits
+VHDL lab work for computer architecture — adders, subtractors, comparators and flip-flops, ready to simulate and synthesise
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | Python |
-| Stars | 16 |
-| Forks | 2 |
+| Primary language | VHDL |
+| Stars | 2 |
+| Forks | 1 |
 | Open issues | 0 |
-| Last repository update | 2023-07-06 |
+| Last repository update | 2023-03-02 |
 
-**Topics:** `amazon` `automation` `beautifulsoup` `bot` `csv` `e-commerce` `email-automation` `price-tracker` `python` `web-scraping`
+**Topics:** `adders` `comparator` `computer-architecture` `digital-logic` `flip-flops` `hardware-design` `hdl` `lab` `makaut` `vhdl`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/AmazonPriceDropAlert)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/ComputerArchitecture-PCC-CS492)
