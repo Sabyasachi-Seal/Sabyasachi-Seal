@@ -1,6 +1,6 @@
 # Community snapshot
 
-> Automated public-data snapshot for **2026-12-21 (UTC)**.
+> Automated public-data snapshot for **2026-12-25 (UTC)**.
 
 | Public metric | Current value |
 | --- | ---: |
@@ -8,7 +8,7 @@
 | Public repositories | 80 |
 | Original repositories | 52 |
 | Combined repository stars | 421 |
-| Repository forks | 125 |
+| Repository forks | 121 |
 
 ## Most-starred repositories
 
