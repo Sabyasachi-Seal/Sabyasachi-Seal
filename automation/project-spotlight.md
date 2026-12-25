@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-24
+# Project spotlight · 2026-12-25
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [ComputerArchitecture-PCC-CS492](https://github.com/Sabyasachi-Seal/ComputerArchitecture-PCC-CS492)
+## [ResumeShortlistAI](https://github.com/Sabyasachi-Seal/ResumeShortlistAI)
 
-VHDL lab work for computer architecture — adders, subtractors, comparators and flip-flops, ready to simulate and synthesise
+Screen resumes against a job description automatically — embeddings, ATS-style scoring and Ollama-written emails to shortlisted candidates
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | VHDL |
+| Primary language | Python |
 | Stars | 2 |
-| Forks | 1 |
+| Forks | 0 |
 | Open issues | 0 |
-| Last repository update | 2023-03-02 |
+| Last repository update | 2025-04-11 |
 
-**Topics:** `adders` `comparator` `computer-architecture` `digital-logic` `flip-flops` `hardware-design` `hdl` `lab` `makaut` `vhdl`
+**Topics:** `ai` `ats` `automation` `gradio` `llm` `multi-agent` `ollama` `python` `recruitment` `resume-parser` `vector-embeddings`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/ComputerArchitecture-PCC-CS492)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/ResumeShortlistAI)
