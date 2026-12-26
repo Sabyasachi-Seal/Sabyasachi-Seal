@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-25
+# Project spotlight · 2026-12-26
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [ResumeShortlistAI](https://github.com/Sabyasachi-Seal/ResumeShortlistAI)
+## [Resume](https://github.com/Sabyasachi-Seal/Resume)
 
-Screen resumes against a job description automatically — embeddings, ATS-style scoring and Ollama-written emails to shortlisted candidates
+A LaTeX resume that builds itself — every push compiles the PDF and publishes it to GitHub Pages with Actions
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | Python |
-| Stars | 2 |
+| Primary language | TeX |
+| Stars | 6 |
 | Forks | 0 |
 | Open issues | 0 |
-| Last repository update | 2025-04-11 |
+| Last repository update | 2025-03-29 |
 
-**Topics:** `ai` `ats` `automation` `gradio` `llm` `multi-agent` `ollama` `python` `recruitment` `resume-parser` `vector-embeddings`
+**Topics:** `automation` `ci-cd` `github-actions` `github-pages` `latex` `overleaf` `pdf` `resume` `resume-template` `tex`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/ResumeShortlistAI)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/Resume)
