@@ -13,11 +13,19 @@
       ],
       "message": "chore: automated project-spotlight refresh [2/3]",
       "task": "project-spotlight"
+    },
+    {
+      "files": [
+        "automation/community-stats.md"
+      ],
+      "message": "chore: automated community-stats refresh [3/3]",
+      "task": "community-stats"
     }
   ],
   "completedTasks": [
     "followers",
-    "project-spotlight"
+    "project-spotlight",
+    "community-stats"
   ],
   "date": "2026-12-28",
   "plannedTasks": [
