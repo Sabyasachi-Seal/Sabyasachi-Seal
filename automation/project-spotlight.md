@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-28
+# Project spotlight · 2026-12-29
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [AmazonPriceDropAlert](https://github.com/Sabyasachi-Seal/AmazonPriceDropAlert)
+## [pluckcart-erp-portal](https://github.com/Sabyasachi-Seal/pluckcart-erp-portal)
 
-Never miss an Amazon price drop — a Python bot scrapes prices, logs them to CSV and emails you the moment a deal hits
+ERPNext setup notes for the PluckCart ERP portal — a practical guide to installing Frappe/ERPNext on Ubuntu
 
 | Project detail | Value |
 | --- | --- |
 | Primary language | Python |
-| Stars | 16 |
-| Forks | 2 |
+| Stars | 5 |
+| Forks | 0 |
 | Open issues | 0 |
-| Last repository update | 2023-07-06 |
+| Last repository update | 2024-02-09 |
 
-**Topics:** `amazon` `automation` `beautifulsoup` `bot` `csv` `e-commerce` `email-automation` `price-tracker` `python` `web-scraping`
+**Topics:** `business-management` `docker` `erp` `erpnext` `frappe` `javascript` `mariadb` `python` `self-hosted` `web-app`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/AmazonPriceDropAlert)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/pluckcart-erp-portal)
