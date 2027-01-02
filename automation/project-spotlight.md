@@ -1,19 +1,19 @@
-# Project spotlight · 2026-12-31
+# Project spotlight · 2027-01-02
 
 > Today's deterministic project highlight, refreshed from the public GitHub API.
 
-## [CodingInPython](https://github.com/Sabyasachi-Seal/CodingInPython)
+## [WK-Assignment](https://github.com/Sabyasachi-Seal/WK-Assignment)
 
-Python practice covering OOP, data structures, algorithms and everyday scripting — a workout routine for cleaner code
+A written answer to a backend assignment — REST endpoints, pagination, search, caching and PostgreSQL schema trade-offs
 
 | Project detail | Value |
 | --- | --- |
-| Primary language | Python |
-| Stars | 4 |
-| Forks | 1 |
+| Primary language | Multiple technologies |
+| Stars | 3 |
+| Forks | 0 |
 | Open issues | 0 |
-| Last repository update | 2022-06-30 |
+| Last repository update | 2024-01-17 |
 
-**Topics:** `algorithms` `beginner-project` `dsa` `exercises` `learning` `oop` `practice` `python` `python3` `scripting`
+**Topics:** `api-design` `backend` `caching` `documentation` `interview` `postgresql` `rest-api` `scalability` `sql` `system-design`
 
-[Explore the repository →](https://github.com/Sabyasachi-Seal/CodingInPython)
+[Explore the repository →](https://github.com/Sabyasachi-Seal/WK-Assignment)
